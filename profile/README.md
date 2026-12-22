@@ -52,7 +52,7 @@
 **X1miyaStudio** — независимая авторская лаборатория и студия разработки контента для **Minecraft Java, Bedrock и Dungeons II**.
 * **Системный инжиниринг:** математика на скорбордах, мультиверсионные `overlays` (`1.20.2–26.4+`) и универсальные `.jar`-моды, стабильный Script API для Bedrock (`1.21.60+ / 26.x`) без экспериментов, а также моды для **Minecraft Dungeons II** (UE 5.6 / NeoRune).
 * **Визуал и продакшн:** `Item Display`, частицы, *Animated Java*, ручной пиксель-арт без ИИ-обложек, двуязычные релизы (`EN + RU`).
-* **Проекты:** 7 Java-датапаков и `.jar`-модов (*Lactose*, *Visual Drops & Cosmetics*, *Explosion Item*, *Acid Rain*, *Artisan's Sockets*, *QuickStack+*, *Better Blast Furnace*), 6 аддонов для Bedrock Edition, 2 мода для MD2 (*Realtime Clock Overlay*, *Sprint Momentum*), флагманские карты (*Secret Hidden Buttons v2.2.1*, *Комбинация v1.2.2*, *Угадай Майнкрафтера по голосу Ч.1 v3.0.1*) и *Chemistry Teleport*.
+* **Проекты:** 7 Java-датапаков и `.jar`-модов (*Lactose*, *Visual Drops & Cosmetics*, *Explosion Item*, *Acid Rain*, *Artisan's Sockets*, *QuickStack+*, *Better Blast Furnace*), 6 аддонов для Bedrock Edition, 2 мода для MD2 (*Realtime Clock Overlay*, *Sprint Momentum*), флагманские карты (*Secret Hidden Buttons v2.2.1*, *Комбинация v1.2.2*, *Угадай Майнкрафтера по голосу Ч.1 v3.0.1*, *Эффект Манделы V2.0*) и *Chemistry Teleport*.
 
 Полная версия этой страницы со всеми бейджами, карточками и командой: [**profile/README_RU.md**](https://github.com/X1miyaStudio/.github/blob/main/profile/README_RU.md)
 
@@ -390,6 +390,16 @@
       <p>Full no-OptiFine remaster (<code>v3.0.1</code>, Minecraft 1.21.11, RU): 30 redesigned levels, 90 Russian Minecraft YouTubers, custom 3D retro radio player, and 17 advancements.</p>
     </td>
     <td width="50%" valign="top">
+      <h3 align="center">🌀 Mandela Effect V2.0</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Version-v2.0.0-C084FC?style=flat-square" alt="v2.0.0" />
+        <a href="https://minecraft-inside.ru/maps/171857-effekt-mandely.html">
+          <img src="https://img.shields.io/badge/Minecraft_Inside-RU-brightgreen?style=flat-square" />
+        </a>
+      </p>
+      <p>Psychological observation &amp; memory puzzle map (<code>v2.0.0</code>, Minecraft 1.21.11, EN + RU, no OptiFine): 12 rooms across 3 acts (78 anomaly scenarios incl. <i>The Exit 8</i> homage), 3D Chrono-Scanner, Reveal mode, 3 game modes &amp; 27 advancements.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">🌀 Chemistry Teleport</h3>
       <p align="center">
         <a href="https://github.com/X1miya/chemistry_teleport">
@@ -406,7 +416,6 @@
 ### 🧬 Studio Laboratory (WIP)
 
 ```text
-├── 🌀 Mandela Effect V2.0 ------------------ 12 anomaly rooms, 78 scenarios, 3 modes, built-in RP (99% · release prep)
 ├── 🧪 Twin Trials: Race of Trials ---------- Competitive 2-player duel map on Java 1.21.11 (95% · final playtesting)
 ├── ⚡ Flash Simulator V2.0 ----------------- Super-speed progression & abilities map (95% · final QA)
 ├── 📸 Guess by Photo · Pt.1 (V3.0) --------- No-OptiFine 30-level remaster + 27 advancements (90% · final polish)

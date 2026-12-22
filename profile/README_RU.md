@@ -376,6 +376,16 @@
       <p>Полный ремастер без OptiFine (<code>v3.0.1</code>, Minecraft 1.21.11, RU): 30 уровней, 90 русскоязычных майнкрафт-ютуберов, кастомный 3D-проигрыватель ретро-радио и 17 достижений.</p>
     </td>
     <td width="50%" valign="top">
+      <h3 align="center">🌀 Эффект Манделы V2.0</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Version-v2.0.0-C084FC?style=flat-square" alt="v2.0.0" />
+        <a href="https://minecraft-inside.ru/maps/171857-effekt-mandely.html">
+          <img src="https://img.shields.io/badge/Minecraft_Inside-RU-brightgreen?style=flat-square" />
+        </a>
+      </p>
+      <p>Карта на внимательность и память (<code>v2.0.0</code>, Minecraft 1.21.11, RU + EN, без OptiFine): 12 комнат в 3 актах (78 сценариев, оммаж <i>The Exit 8</i>), 3D Хроно-Сканер, режим Reveal, 3 режима и 27 достижений.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">🌀 Chemistry Teleport</h3>
       <p align="center">
         <a href="https://github.com/X1miya/chemistry_teleport">
@@ -392,7 +402,6 @@
 ### 🧬 В разработке (WIP)
 
 ```text
-├── 🌀 Эффект Манделы V2.0 ------------------ 12 комнат аномалий, 78 сценариев, 3 режима, свой РП (99% · подготовка к релизу)
 ├── 🧪 Twin Trials: Гонка Испытаний -------- Соревновательная дуэльная карта под Java 1.21.11 (95% · финальные тесты)
 ├── ⚡ Симулятор Флеша V2.0 ---------------- Карта суперскорости: механики бега, прокачка и уровни (95% · финальный QA)
 ├── 📸 Угадай по фото · Ч.1 (V3.0) --------- Ремастер 30 уровней без OptiFine + 27 ачивок (90% · финальная полировка)
