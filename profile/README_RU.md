@@ -19,9 +19,6 @@
   <a href="https://x1miyastudio.github.io/">
     <img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-X1miyaStudio-00FF88?style=for-the-badge&logo=githubpages&logoColor=black" alt="Сайт" />
   </a>
-  <a href="https://modrinth.com/organization/x1miyastudio">
-    <img src="https://img.shields.io/badge/Modrinth-X1miyaStudio-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth" />
-  </a>
   <a href="https://curseforge.com/members/x1miyastudio/projects">
     <img src="https://img.shields.io/badge/CurseForge-Projects-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge" />
   </a>
@@ -79,9 +76,6 @@
         <a href="https://github.com/X1miyaStudio/Lactose">
           <img src="https://img.shields.io/badge/GitHub-v2.0.3-00FF88?style=flat-square&logo=github&logoColor=black" />
         </a>
-        <a href="https://modrinth.com/datapack/lactose-intolerance">
-          <img src="https://img.shields.io/badge/Modrinth-DP_%2B_Mod-00AF5C?style=flat-square&logo=modrinth&logoColor=white" />
-        </a>
         <a href="https://www.curseforge.com/minecraft/data-packs/lactose-digestion-milk-survival-mechanics">
           <img src="https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white" />
         </a>
@@ -99,9 +93,6 @@
       <p align="center">
         <a href="https://github.com/X1miyaStudio/Visual-Drops-and-Cosmetics">
           <img src="https://img.shields.io/badge/GitHub-v2.0.2-00FF88?style=flat-square&logo=github&logoColor=black" />
-        </a>
-        <a href="https://modrinth.com/datapack/visual-drops-and-cosmetics">
-          <img src="https://img.shields.io/badge/Modrinth-DP_%2B_Mod-00AF5C?style=flat-square&logo=modrinth&logoColor=white" />
         </a>
         <a href="https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics">
           <img src="https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white" />
@@ -122,9 +113,6 @@
       <p align="center">
         <a href="https://github.com/X1miyaStudio/Explosion-Item">
           <img src="https://img.shields.io/badge/GitHub-v2.1.0-00FF88?style=flat-square&logo=github&logoColor=black" />
-        </a>
-        <a href="https://modrinth.com/datapack/explosion-item">
-          <img src="https://img.shields.io/badge/Modrinth-DP_%2B_Mod-00AF5C?style=flat-square&logo=modrinth&logoColor=white" />
         </a>
         <a href="https://www.curseforge.com/minecraft/data-packs/explosion-item">
           <img src="https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white" />
@@ -201,9 +189,6 @@
       <p align="center">
         <a href="https://github.com/X1miyaStudio/Better-Blast-Furnuce">
           <img src="https://img.shields.io/badge/GitHub-v2.0.2-00FF88?style=flat-square&logo=github&logoColor=black" />
-        </a>
-        <a href="https://modrinth.com/datapack/better-blast-furnace">
-          <img src="https://img.shields.io/badge/Modrinth-DP_%2B_Mod-00AF5C?style=flat-square&logo=modrinth&logoColor=white" />
         </a>
         <a href="https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio">
           <img src="https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white" />
@@ -406,7 +391,7 @@
 ├── ⚡ Симулятор Флеша V2.0 ---------------- Карта суперскорости: механики бега, прокачка и уровни (95% · финальный QA)
 ├── 📸 Угадай по фото · Ч.1 (V3.0) --------- Ремастер 30 уровней без OptiFine + 27 ачивок (90% · финальная полировка)
 ├── 🚩 Захват Флага (v0.11.0) -------------- 8 уникальных арен, 10 классов + играбельный полигон классов (80%)
-└── 🟢 Модерация площадок ------------------ Modrinth (Acid Rain, Artisan's Sockets, QuickStack+) и CurseForge (5 Bedrock-аддонов, 7 JAR-модов, 2 MD2-мода)
+└── 🟢 Модерация площадок ------------------ CurseForge (WinterEvent, Эффект Манделы V2.0)
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,50:00FF88,100:0D1117&height=25&section=header" width="100%" alt="divider" />
